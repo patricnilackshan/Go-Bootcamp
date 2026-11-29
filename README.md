@@ -41,8 +41,8 @@ A personal learning log for Go. Each numbered folder in `01basics/` is a self-co
 
 ### Installation & Run
 ```bash
-git clone https://github.com/patricnilackshan/go-bootcamp.git
-cd go-bootcamp
+git clone https://github.com/patricnilackshan/Go-Bootcamp.git
+cd Go-Bootcamp
 
 # Run any lesson
 go run ./01basics/05pointers
@@ -56,7 +56,7 @@ go vet ./...
 ## Project Structure
 
 ```
-go-bootcamp/
+Go-Bootcamp/
 ├── 01basics/
 │   ├── 01variables/main.go ... 10functions/main.go   # One runnable lesson per folder
 ├── go.mod

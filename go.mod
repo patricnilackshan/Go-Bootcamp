@@ -1,3 +1,3 @@
-module github.com/patricnilackshan/go-bootcamp
+module github.com/patricnilackshan/Go-Bootcamp
 
 go 1.27.2
